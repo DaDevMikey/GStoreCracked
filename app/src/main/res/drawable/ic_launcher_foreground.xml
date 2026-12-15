@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Subtle soft drop shadow under the store bag -->
+    <path
+        android:fillColor="#26061033"
+        android:pathData="M34,42 L74,42 C77.3,42 80,44.7 80,48 L80,74 C80,78.4 76.4,82 72,82 L36,82 C31.6,82 28,78.4 28,74 L28,48 C28,44.7 30.7,42 34,42 Z" />
+
+    <!-- Store bag handle -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="4.2"
+        android:strokeLineCap="round"
+        android:pathData="M43,41 L43,35 C43,29.5 47.9,25 54,25 C60.1,25 65,29.5 65,35 L65,41" />
+
+    <!-- Main One UI rounded store bag body -->
+    <path
+        android:pathData="M34,39 L74,39 C77.3,39 80,41.7 80,45 L80,71 C80,75.4 76.4,79 72,79 L36,79 C31.6,79 28,75.4 28,71 L28,45 C28,41.7 30.7,39 34,39 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="54"
+                android:startY="39"
+                android:endX="54"
+                android:endY="79"
+                android:type="linear">
+                <item android:color="#FFFFFF" android:offset="0.0" />
+                <item android:color="#E6EEFF" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Crisp downward download arrow inside the bag -->
+    <path
+        android:fillColor="#1A45B8"
+        android:pathData="M54,47.5 C55.4,47.5 56.5,48.6 56.5,50 L56.5,60.2 L60.3,56.4 C61.3,55.4 62.9,55.4 63.8,56.4 C64.8,57.4 64.8,59 63.8,59.9 L55.8,67.9 C54.8,68.9 53.2,68.9 52.2,67.9 L44.2,59.9 C43.2,59 43.2,57.4 44.2,56.4 C45.1,55.4 46.7,55.4 47.7,56.4 L51.5,60.2 L51.5,50 C51.5,48.6 52.6,47.5 54,47.5 Z" />
+
+    <!-- Amber QA indicator dot on top-right corner of the bag -->
+    <path
+        android:fillColor="#FFB020"
+        android:strokeColor="#0E1E5B"
+        android:strokeWidth="2.2"
+        android:pathData="M75,41 m-7,0 a7,7 0 1,0 14,0 a7,7 0 1,0 -14,0" />
+
+</vector>
